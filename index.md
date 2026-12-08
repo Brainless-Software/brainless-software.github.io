@@ -5,6 +5,7 @@
 Software for which you do not need a brain to use
 
 * [qppte](https://brainless-software.github.io/qppte/) - Embeddable code editor for Python.
+* [PyTide6](https://github.com/priimak/PyTide6) - Extension API to [PySide6](https://doc.qt.io/qtforpython-6/) GUI library.
 * I2C
   * [i2c_api](https://brainless-software.github.io/i2c_api/) - Abstract Python API for talking to I2C devices. 
   * [i2c_drivers](https://github.com/Brainless-Software/i2c_drivers) - Implementation of the above API for several common USB-I2C bridges/dongles. 
